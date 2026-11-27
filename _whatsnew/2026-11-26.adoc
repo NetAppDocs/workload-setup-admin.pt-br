@@ -1,0 +1,21 @@
+= Edite o título e a descrição personalizados do painel
+:allow-uri-read: 
+
+
+
+
+[[edit-a-custom-dashboard-title-and-description]]
+=== Edite o título e a descrição personalizados do painel
+
+Você pode editar o título e a descrição de um painel personalizado no catálogo de painéis ou na visualização do painel para mantê-los precisos conforme o painel mudar. Ambos os campos são obrigatórios, e dois painéis podem ter o mesmo título.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/manage-custom-dashboards.html["Aprenda a gerenciar painéis personalizados"]
+
+
+
+[[associate-multiple-fsx-for-ontap-file-systems-with-a-link]]
+=== Associe vários sistemas de arquivos do FSx for ONTAP a um link
+
+Agora você pode associar vários sistemas de arquivos do FSx for ONTAP a um link novo ou existente em um único fluxo de trabalho, em vez de repetir a associação para cada sistema de arquivos. Você pode autenticar o link inserindo as credenciais do ONTAP para cada sistema de arquivos ou aplicando as mesmas credenciais a vários sistemas de arquivos.
+
+link:https://docs.netapp.com/us-en/workload-setup-admin/create-link.html["Aprenda como associar um link aos sistemas de arquivos FSx for ONTAP"]

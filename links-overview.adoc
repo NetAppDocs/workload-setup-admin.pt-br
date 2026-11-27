@@ -11,7 +11,7 @@ summary: Um link do Workload Factory cria uma relação de confiança e conectiv
 
 
 [role="lead"]
-Um link do NetApp Workload Factory cria uma relação de confiança e conectividade entre uma conta do Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP. Isso permite que você monitore e gerencie determinados recursos do sistema de arquivos diretamente pelas chamadas à API REST do ONTAP, que não estão disponíveis pela API do Amazon FSx for ONTAP.
+Um link do NetApp Workload Factory cria uma relação de confiança e conectividade entre uma conta do Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP. Esse link permite monitorar e gerenciar determinados recursos do sistema de arquivos diretamente por meio de chamadas à API REST do ONTAP, que não estão disponíveis na API do Amazon FSx for ONTAP.
 
 Você não precisa de um link para começar a usar o Workload Factory, mas em alguns casos você precisará criar um link para desbloquear todos os recursos e funcionalidades de carga de trabalho do Workload Factory.
 
@@ -20,12 +20,12 @@ Você não precisa de um link para começar a usar o Workload Factory, mas em al
 [[why-links-are-beneficial]]
 == Por que links são benéficos
 
-Os links são vantajosos porque permitem que o Workload Factory execute operações que não estão disponíveis nativamente por meio da API do Amazon FSx for ONTAP. Os links possibilitam recursos e automações avançadas do ONTAP, o que aprimora o gerenciamento dos sistemas de arquivos do FSx for ONTAP.
+Os links permitem que o Workload Factory execute operações que não estão disponíveis nativamente por meio da API do Amazon FSx for ONTAP. Os links permitem recursos avançados e automações do ONTAP, o que aprimora o gerenciamento dos sistemas de arquivos FSx for ONTAP.
 
-Aqui estão alguns benefícios de usar links:
+Os links oferecem estes benefícios:
 
-* O link permite que o NetApp Console envie comandos do ONTAP diretamente para o seu sistema de arquivos FSx for ONTAP, trazendo recursos avançados do ONTAP além do que a AWS oferece nativamente.
-* Os links utilizam o AWS Lambda para executar código em resposta a eventos. Essa abordagem sem servidor elimina a dependência de uma instância em execução na sua VPC.
+* Os links permitem que o NetApp Console envie comandos do ONTAP diretamente para o seu sistema de arquivos FSx for ONTAP, fornecendo recursos avançados do ONTAP além do que a AWS oferece nativamente.
+* O Links utiliza o AWS Lambda para executar código em resposta a eventos. Essa abordagem sem servidor elimina a dependência de uma instância em execução na sua VPC.
 
 
 
@@ -33,22 +33,22 @@ Aqui estão alguns benefícios de usar links:
 [[how-links-work]]
 == Como funcionam os links
 
-Os links utilizam o AWS Lambda. O Lambda executa código em resposta a eventos e gerencia automaticamente os recursos de computação necessários para esse código. Os links que você cria fazem parte da sua conta NetApp e estão associados a uma conta da AWS.
+Os links usam o AWS Lambda. O Lambda executa código em resposta a eventos e gerencia automaticamente os recursos de computação necessários para esse código. Os links que você cria fazem parte da sua conta da NetApp e estão associados a uma conta da AWS.
 
-Após criar um link, você pode associá-lo a um ou mais sistemas de arquivos FSx for ONTAP. Cada sistema de arquivos pode ser associado a apenas um link na mesma conta NetApp. Se você tiver várias contas NetApp, um único sistema de arquivos pode ser associado a links adicionais em contas NetApp diferentes.
+Após criar um link, você pode associá-lo a um ou mais sistemas de arquivos do FSx for ONTAP. Você pode selecionar vários sistemas de arquivos e associá-los a um link novo ou existente em uma única operação, mesmo que o link já tenha sistemas de arquivos associados. Cada sistema de arquivos pode ser associado a apenas um link na mesma conta do NetApp. Se você tiver várias contas do NetApp, um único sistema de arquivos poderá ser associado a links adicionais em contas diferentes do NetApp.
 
-Você cria e associa links da carga de trabalho de armazenamento no o Workload Factory.
+Você cria e associa links na página Links do menu Administração no Workload Factory.
 
-Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do Workload Factory ou com suas credenciais armazenadas no AWS Secrets Manager. O Workload Factory não oferece suporte à alteração dos modos de autenticação.
+Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do Workload Factory ou no AWS Secrets Manager. O Workload Factory não oferece suporte à alteração de modos de autenticação.
 
-A conectividade de links para contas GovCloud é suportada. O NetApp Workload Factory usa chaves de autenticação GovCloud, permitindo acesso seguro e sem agente ao FSx for ONTAP para operações ONTAP por meio de mecanismos aprovados GovCloud.
+O Workload Factory oferece suporte à conectividade de links para contas do GovCloud. O Workload Factory utiliza chaves de autenticação do GovCloud, permitindo acesso seguro e sem agente às operações do FSx for ONTAP por meio de mecanismos aprovados pelo GovCloud.
 
 
 
 [[costs]]
 == Custos
 
-Cada transação realizada pelo Lambda gera uma cobrança. Como o Lambda atua como um intermediário entre os dois sistemas, há uma cobrança quando o Lambda envia uma solicitação para a API REST do ONTAP em um sistema de arquivos e quando envia a resposta de volta para o Workload Factory.
+Cada transação que o Lambda executa gera uma cobrança. Como o Lambda atua como um intermediário entre o Workload Factory e o sistema de arquivos, você é cobrado quando o Lambda envia uma solicitação para a API REST do ONTAP em um sistema de arquivos e quando envia a resposta de volta para o Workload Factory.
 
 link:https://aws.amazon.com/lambda/pricing/["Saiba mais sobre os custos relacionados ao uso do AWS Lambda"^]
 
@@ -71,9 +71,9 @@ As funcionalidades que requerem um link incluem:
 * Criação e gerenciamento de políticas de snapshots para SLA de proteção personalizado
 * Aprimoramentos no gerenciamento de inodes para o gerenciamento automático de capacidade
 * Crescimento automático de volume para escalonamento elástico
-* Criação e gerenciamento de clones instantâneos e no local para clonagem de dados
-* Exibindo métricas adicionais diretamente do ONTAP, como a versão do ONTAP
-* Exibindo detalhes da LIF da storage VM e do cluster, incluindo funções, endpoints, nós, endereços IP e status
+* Criação e gerenciamento de clones para clonagem instantânea de dados no local
+* Métricas adicionais diretamente do ONTAP, como a versão do ONTAP
+* Detalhes da LIF da VM de armazenamento e do cluster, incluindo funções, endpoints, nós, endereços IP e status
 * Detalhamento dos componentes para eventos de latência
 
 

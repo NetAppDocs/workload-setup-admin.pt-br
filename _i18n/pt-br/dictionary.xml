@@ -985,7 +985,6 @@
   <block id="23f4fbebbe0125e9fa4a06e2e7e8b9fc" category="list-text">Depois de usar o console do Workload Factory para definir a operação que deseja executar, copie o código da API no Codebox.</block>
   <block id="8c308624c961296988a91695046fff26" category="list-text">Depois de usar o console do Workload Factory para definir a operação que deseja executar, copie a AWS CLI no Codebox.</block>
   <block id="6e9cd110581bdd8427e1caca1ab0a668" category="list-text">Depois de usar o console do Workload Factory para definir a operação que deseja executar, baixe o código do Terraform do Codebox.</block>
-  <block id="8e11dbed1edcb7cf815a9454ba0f0315" category="doc">Novidades nos recursos de administração do NetApp Workload Factory</block>
   <block id="a41dd7aa7d921f9f0881a705d3679e6c" category="section-title">06 de outubro de 2025</block>
   <block id="7fe837fc0a93acdad81da1d440ee3fd2" category="section-title">05 de outubro de 2025</block>
   <block id="516a4939962d11e39f0fbf438b454931" category="summary">Depois de efetuar login e configurar o NetApp Workload Factory, você pode criar e gerenciar o FSx para sistemas de arquivos ONTAP e usar outros recursos do Workload Factory.</block>
@@ -1319,7 +1318,6 @@
   <block id="2c18ddd8b06b4ef1ba84f543d572dc20" category="cell">Relatório de custos mensais</block>
   <block id="e3e28d348f2fd8f74a410b0565f54037" category="cell">Resumo mensal de custos da sua conta, mostrando tendências de gastos, alterações incomuns e as melhores oportunidades de economia para FSx for ONTAP file systems.</block>
   <block id="e298f728c751f07eb265d52e8b508cc2" category="cell">Relatório de custos</block>
-  <block id="f983e68b5fe658be13decdbe22777f19" category="summary">Descubra as novidades nos recursos de administração do Workload Factory, como credenciais de cloud provider, melhorias no Codebox e muito mais.</block>
   <block id="3bb5ae684d139ecc39b584ffe9e6033b" category="paragraph">O serviço de notificação do NetApp Workload Factory inclui a notificação de atraso na replicação.</block>
   <block id="bdd14b3b036670ed34f9ec4d3b52c70c" category="section-title">Suporte para contas AWS GovCloud (EUA)</block>
   <block id="bc2438830b45cc61abad63e0b037a228" category="paragraph">Agora você pode criar contas da AWS GovCloud (EUA) no Workload Factory. Esse tipo de conta usa apenas endpoints e regiões da AWS dos EUA GovCloud para configuração e operações. As credenciais e os segredos permanecem em GovCloud. Regiões GovCloud (EUA) são compatíveis.</block>
@@ -1647,22 +1645,14 @@
   <block id="86030a79fe9a63670fc44ac2aa712502" category="doc">Saiba mais sobre a automação do Codebox no NetApp Workload Factory</block>
   <block id="e730dacf98fdefc31c79fa8f3de18e2b" category="doc">Experiências de console para o NetApp Workload Factory</block>
   <block id="78a68b00b0b76cc261abe8e56546683d" category="doc">Crie um painel personalizado no NetApp Workload Factory</block>
-  <block id="d1b55cbdf6e8ca176a53229f6dc39afc" category="summary">Você pode criar e gerenciar links para estabelecer uma relação de confiança e conectividade entre uma conta do NetApp Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP.</block>
-  <block id="37b002845528ac0296b86d28bb71e5a5" category="doc">Conecte-se a um sistema de arquivos Amazon FSx for ONTAP com um link Lambda</block>
   <block id="5ba5b0aebf03129e0be728e866a2b27b" category="paragraph">Para executar operações avançadas de gerenciamento do ONTAP, configure uma conexão entre sua conta do o Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP. Isso envolve associar links Lambda novos e existentes e autenticar os links. A associação de links permite que você monitore e gerencie determinados recursos diretamente do sistema de arquivos FSx for ONTAP que não estão disponíveis por meio da API do Amazon FSx for ONTAP.</block>
   <block id="95254aef509d2d84e8ee7dd3052d1b61" category="paragraph"><block ref="97608ab403cabf20e3bcac439aacde61" category="inline-link-macro-rx"></block>.</block>
   <block id="eb72702456cb13d975ccfacb15b610d0" category="paragraph">Os links usam o AWS Lambda para executar código em resposta a eventos e gerenciam automaticamente os recursos de computação necessários para esse código. Os links que você cria fazem parte da sua conta NetApp e estão associados a uma conta da AWS.</block>
   <block id="de753f9064c7210624293a7c1d1e13f9" category="paragraph">Você pode criar um link em sua conta ao definir um sistema de arquivos FSx for ONTAP. Você usa esse link para esse sistema de arquivos e pode usá-lo para outros sistemas de arquivos FSx for ONTAP. Você também pode associar um link a um sistema de arquivos posteriormente.</block>
-  <block id="8525c310ff1b921b05db83eb21ea6be7" category="paragraph">Os links exigem autenticação. Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do o Workload Factory ou com suas credenciais armazenadas no AWS Secrets Manager. Apenas um método de autenticação é compatível por link. Por exemplo, se você selecionar autenticação de link com o AWS Secrets Manager, não poderá alterar o método de autenticação depois.</block>
   <block id="6b7123710c1d7db8c41a9ececb7ce5dd" category="admonition">O AWS Secrets Manager não é compatível quando você usa um agente de Console.</block>
   <block id="2c1b9e7969c6e96f38bd871fc9f26ae1" category="section-title">Associar um novo link</block>
   <block id="05a2e668e80fd3ace12e9585ebc06578" category="paragraph">Associar um novo link inclui a criação e a associação do link.</block>
-  <block id="0d9cf45fb23b4088730f72dd43be4a9b" category="paragraph">Você tem duas opções para criar links neste fluxo de trabalho: automaticamente ou manualmente. Se você tiver uma conta da AWS GovCloud, deverá criar um novo link manualmente.</block>
-  <block id="fa1694d04e308a581d5d23c44b278491" category="list-text">Automaticamente: cria um link com registro automático via o Workload Factory. Um link criado automaticamente requer tokens para automação do Workload Factory e o código CloudFormation tem curta duração. Ele pode ser usado por até seis horas.</block>
-  <block id="952da3361b1e3ca5daa8c23a39780e18" category="list-text">Manualmente: Cria um link com registro manual usando o CloudFormation ou Terraform do Codebox. O código persiste, dando a você mais tempo para concluir a operação. Isso é útil ao trabalhar com diferentes equipes, como Segurança e DevOps, que podem precisar primeiro conceder as permissões necessárias para concluir a criação do link.</block>
-  <block id="758ce486f132a2978be7ecfbcd518afa" category="list-text">Você deve considerar qual opção de criação de links você usará.</block>
   <block id="d6305b17d1542122d978c37db15fd5d3" category="inline-link-macro">Adicionar credenciais no o Workload Factory</block>
-  <block id="4c4658c6e6bcc607d3d1e8c00d38f9b6" category="list-text">Você precisa ter pelo menos um sistema de arquivos FSx for ONTAP no o Workload Factory. Para descobrir sistemas de arquivos FSx for ONTAP, você deve ter uma conta AWS com permissões para instâncias FSx for ONTAP e <block ref="a253a365fdf90416889360c06d5b56a2" category="inline-link-macro-rx"></block> com permissões de visualização, planejamento e análise para o gerenciamento de armazenamento.</block>
   <block id="d7a33a9350fbc2bb6f775eabf85866de" category="list-text">As seguintes portas devem estar abertas no grupo de segurança associado ao sistema de arquivos Amazon FSx for ONTAP para a conectividade do link.</block>
   <block id="3b6158401b21fd0fabd6f75b8d9c8c23" category="list-text">Para o console do Workload Factory: porta 443 (HTTPS)</block>
   <block id="64153de607e9925466a905a664c31502" category="list-text">Para CloudShell e FSx para ONTAP análise de eventos do Sistema de Gerenciamento de Emergências (EMS): porta 22 (SSH)</block>
@@ -1691,33 +1681,21 @@
   <block id="bab25954c067653929b889d687bcb718" category="paragraph">A caixa de diálogo Redirecionar para CloudFormation é exibida e explica como criar o link a partir do serviço CloudFormation da AWS.</block>
   <block id="c602cdf8533ce956e9f326890f6d8723" category="list-text">Selecione *Continuar* para abrir o Console de Gerenciamento da AWS e, em seguida, faça login na conta da AWS para este sistema de arquivos FSx for ONTAP.</block>
   <block id="4e4d4587b3d4f525dd0bfabd81edb7d7" category="paragraph">O CloudFormation template concede três permissões ao Lambda quando você o inicia. O Workload Factory usa essas permissões ao utilizar links.</block>
-  <block id="4d4e41a17abafe417449016add2ee0bd" category="list-text">Selecione *Criar pilha* e depois selecione *Continuar*.</block>
   <block id="6f0344b8291b1471c971ba88374dce8a" category="paragraph">Você pode acompanhar o status da criação do link na página de Eventos. Isso não deve levar mais de cinco minutos.</block>
-  <block id="7580bfe7832e708a7a254e231956ba42" category="list-text">Retorne à interface do Workload Factory e você verá que o link está associado ao sistema de arquivos Amazon FSx for ONTAP.</block>
   <block id="a85b3f8e5456d47e8056e0372aeccb2a" category="open-title">Criar manualmente</block>
-  <block id="325013ba9d083d4d579a01c87b58a749" category="paragraph">Você pode criar um link usando duas ferramentas de Infraestrutura como Código (IaC) do Codebox: CloudFormation ou Terraform. Com essa opção, você extrai o ARN do link da AWS CloudFormation e o informa aqui. O Workload Factory registra o link manualmente para você.</block>
   <block id="7b8171c19525234afed5066a22d0bdbe" category="list-text">Na página Criar Link, selecione *Criar manualmente* e, em seguida, selecione CloudFormation ou Terraform na caixa de código.</block>
   <block id="bf419e3bcb855d67fd85a99f9a55eb97" category="list-text">Em Detalhes e credenciais, forneça o seguinte:</block>
   <block id="d37d952a78337c053485a61317b953df" category="list-text">*AWS Secrets Manager*: Sempre ativado para contas GovCloud. Opcional para outras contas. Permite que o NetApp Workload Factory obtenha as credenciais de acesso do FSx for ONTAP do seu AWS Secrets Manager.</block>
   <block id="f3a06ea1d47de2a4216fe3fd53364d24" category="list-text">*Fornecido pelo usuário*: selecione esta opção para atribuir uma função de execução Lambda específica e suas políticas associadas ao link Lambda. As seguintes permissões são necessárias para a política de permissões do Lambda. A<block ref="e6b67e3118c0caaf2206ab3d3fba8d67" prefix=" " category="inline-code"></block> permissão é necessária somente ao usar AWS Secrets Manager.</block>
-  <block id="1ca9512c09f6b26312a475fda293b54a" category="list-text">*Cadastro de link*: Selecione CloudFormation ou Terraform para obter instruções sobre como cadastrar o link e siga as instruções.</block>
   <block id="1425c9b22ae63851bbaa938ebc0a967d" category="list-text">Após criar a stack com sucesso, cole o ARN do Lambda na caixa de texto no console do Workload Factory. O Workload Factory recupera automaticamente a conta da AWS, a localização e o grupo de segurança com base no sistema de arquivos FSx for ONTAP.</block>
   <block id="47dfa5e12270c73140e2f3dc8b32a020" category="paragraph">O Workload Factory associa o link ao sistema de arquivos FSx for ONTAP. Você pode executar operações avançadas do ONTAP.</block>
   <block id="48457d7f94975228307244f863f96fee" category="section-title">Associar um link existente a um sistema de arquivos do Amazon FSx for ONTAP</block>
   <block id="0b1685216b81bbd8b7a0d6bb09435f98" category="paragraph">Após criar um link, associe-o a um ou mais sistemas de arquivos FSx for ONTAP.</block>
   <block id="757a7ffb20a279d7239febb013141ad5" category="list-text">Selecione o menu <block ref="d1917ed039a7bd34b3d1373e5ffc5ece" category="inline-image-macro-rx" type="image"></block> e depois selecione *Storage*.</block>
   <block id="c9183e42d9edf5bc557a95d0fcd830f8" category="list-text">No menu Storage, selecione *FSx for ONTAP*.</block>
-  <block id="40be05127ecd2439f7ee7256f055873a" category="list-text">No *FSx for ONTAP*, selecione o menu de ações do sistema de arquivos ao qual deseja associar um link e, em seguida, selecione *Associar link*.</block>
-  <block id="447f36846a239be6be0faf7dc1fa0364" category="list-text">Na página Associar link, selecione *Associar um link existente*, selecione o link e selecione *Continuar*.</block>
-  <block id="5b5b11575f2a0c06c832b5cbd1c6dcfe" category="list-text">Selecione o modo de autenticação.</block>
   <block id="219e99148dae7112d47eedc1f49517ae" category="list-text">O Workload Factory: digite a senha duas vezes.</block>
   <block id="b9000423f3d632810a4d8c3550eb4119" category="list-text">AWS Secrets Manager: insira o ARN do segredo.</block>
-  <block id="64c7a4783273d9e14ea971d0631f7ac8" category="paragraph">Verifique se o ARN secreto contém os seguintes pares de chave-valor, embora o _filesystemID_ seja opcional.</block>
-  <block id="1023373ba9dff02b999882804d6dc2ef" category="list-text">filesystemID = FSx_filesystem_id (opcional)</block>
-  <block id="508e0beab9fc0c907eb4adcaa7a736f7" category="list-text">usuário = FSx_user</block>
   <block id="db1e2f706f83d7a3a9a03793db05422a" category="list-text">senha = senha_do_usuário</block>
-  <block id="0dcf8b4e3476c0545950d4d61acb625c" category="admonition">A autenticação com o AWS Secrets Manager requer um usuário, seja o _FSx_user_ que você fornecer ou outro usuário criado no sistema de arquivos FSx for ONTAP. O usuário padrão é<block ref="679500f227997b45be97e3ca8115c678" prefix=" " category="inline-code"></block> se você não fornecer um usuário.</block>
-  <block id="3179fc8078925ef0503270fd907af44c" category="paragraph">O link está associado ao sistema de arquivos Amazon FSx for ONTAP. Você pode executar operações avançadas do ONTAP.</block>
   <block id="eb3eec333eedf15738e12e55e183cdb7" category="paragraph"><block ref="c7c8a4154bf78f63993b7572e6143221" category="inline-link-macro-rx"></block>.</block>
   <block id="db9a0ca8d6bb6376ddaad7f254b049aa" category="section-title">Solucione problemas com a autenticação do link do AWS Secrets Manager</block>
   <block id="642facf67e0ad311eee88b3ab8381590" category="list-text">Problema</block>
@@ -1731,25 +1709,13 @@
   <block id="91a73bc4f293d9fc4712c2770316ae08" category="list-text">ID do sistema de arquivos = FSx_filesystem_id</block>
   <block id="316509fcb5a8d1b5e1280f3f64c594f2" category="list-text">nome de usuário = FSx_user</block>
   <block id="ecc4c534126952c05eb3829106343643" category="list-text">O segredo não contém credenciais ONTAP válidas para autenticação do sistema de arquivos.</block>
-  <block id="b94462bb135856834e40d9c982dbbc8b" category="paragraph">*Solução*: Forneça credenciais que possam autenticar sistemas de arquivos FSx para ONTAP no AWS Secrets Manager.</block>
   <block id="a1a55503b2e2620707db2868ccc2fe24" category="doc">Obtenha ajuda com o NetApp Workload Factory</block>
   <block id="1d85daa8d058598d6553a1e930e88b37" category="doc">Saiba mais sobre painéis personalizados no NetApp Workload Factory</block>
   <block id="4d29eb8c304c032e0b8ec00fb7e0ae46" category="summary">Um link do Workload Factory cria uma relação de confiança e conectividade entre uma conta do Workload Factory e um ou mais sistemas de arquivos FSx para ONTAP.</block>
   <block id="19ecacf22bc9ac252b9476a0a17ca657" category="doc">Saiba mais sobre os links do NetApp Workload Factory</block>
-  <block id="87251eaee5bfd306ceab7bcacfbf47f6" category="paragraph">Um link do NetApp Workload Factory cria uma relação de confiança e conectividade entre uma conta do Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP. Isso permite que você monitore e gerencie determinados recursos do sistema de arquivos diretamente pelas chamadas à API REST do ONTAP, que não estão disponíveis pela API do Amazon FSx for ONTAP.</block>
   <block id="65050310e57f3790fef3c72eb48d33fe" category="section-title">Por que links são benéficos</block>
-  <block id="8db5475a47ce008ca4a3d502a243007d" category="paragraph">Os links são vantajosos porque permitem que o Workload Factory execute operações que não estão disponíveis nativamente por meio da API do Amazon FSx for ONTAP. Os links possibilitam recursos e automações avançadas do ONTAP, o que aprimora o gerenciamento dos sistemas de arquivos do FSx for ONTAP.</block>
-  <block id="abca8c391b472ef4e80c6577b5d5eb2a" category="paragraph">Aqui estão alguns benefícios de usar links:</block>
-  <block id="bf5b08a19bccddd5697b54218eb442dd" category="list-text">O link permite que o NetApp Console envie comandos do ONTAP diretamente para o seu sistema de arquivos FSx for ONTAP, trazendo recursos avançados do ONTAP além do que a AWS oferece nativamente.</block>
-  <block id="92d3d2d26bd62a6b2959d23585ef12a2" category="list-text">Os links utilizam o AWS Lambda para executar código em resposta a eventos. Essa abordagem sem servidor elimina a dependência de uma instância em execução na sua VPC.</block>
   <block id="87684df341e5a7d9f280a7bdf2048a6e" category="section-title">Como funcionam os links</block>
-  <block id="5abd3a6ae198e27e4c8402463411560f" category="paragraph">Os links utilizam o AWS Lambda. O Lambda executa código em resposta a eventos e gerencia automaticamente os recursos de computação necessários para esse código. Os links que você cria fazem parte da sua conta NetApp e estão associados a uma conta da AWS.</block>
-  <block id="e721a1904dd1a2a54d259deb8d176230" category="paragraph">Após criar um link, você pode associá-lo a um ou mais sistemas de arquivos FSx for ONTAP. Cada sistema de arquivos pode ser associado a apenas um link na mesma conta NetApp. Se você tiver várias contas NetApp, um único sistema de arquivos pode ser associado a links adicionais em contas NetApp diferentes.</block>
-  <block id="0d369015d5a60606bb8b6330f6c1030f" category="paragraph">Você cria e associa links da carga de trabalho de armazenamento no o Workload Factory.</block>
-  <block id="7869cf138befae7f7af03581af782724" category="paragraph">Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do Workload Factory ou com suas credenciais armazenadas no AWS Secrets Manager. O Workload Factory não oferece suporte à alteração dos modos de autenticação.</block>
-  <block id="81fccfd8b7cc4d87c0978527048afe60" category="paragraph">A conectividade de links para contas GovCloud é suportada. O NetApp Workload Factory usa chaves de autenticação GovCloud, permitindo acesso seguro e sem agente ao FSx for ONTAP para operações ONTAP por meio de mecanismos aprovados GovCloud.</block>
   <block id="66096c22a6220952b7aef731ef78c167" category="section-title">Custos</block>
-  <block id="2ec62661c871c6dda5bcd49be8cea521" category="paragraph">Cada transação realizada pelo Lambda gera uma cobrança. Como o Lambda atua como um intermediário entre os dois sistemas, há uma cobrança quando o Lambda envia uma solicitação para a API REST do ONTAP em um sistema de arquivos e quando envia a resposta de volta para o Workload Factory.</block>
   <block id="0ab8cd7f04804af6d53be93ef7bd5345" category="inline-link-macro">Saiba mais sobre os custos relacionados ao uso do AWS Lambda</block>
   <block id="70f0040e444997fbb4beeeae8bd03d34" category="paragraph"><block ref="70f0040e444997fbb4beeeae8bd03d34" category="inline-link-macro-rx"></block></block>
   <block id="8cd69d367e2dbdfca9ec0b55ba13baec" category="section-title">Quando um link for necessário</block>
@@ -1765,9 +1731,6 @@
   <block id="0ff428418a3d64cc69a6ee68906a8959" category="list-text">Criação e gerenciamento de políticas de snapshots para SLA de proteção personalizado</block>
   <block id="c92f4938531f7fd55dc831a93892d29a" category="list-text">Aprimoramentos no gerenciamento de inodes para o gerenciamento automático de capacidade</block>
   <block id="3b5c7e283e0b752d51311178d3fa06f1" category="list-text">Crescimento automático de volume para escalonamento elástico</block>
-  <block id="6cdde78d80d6fbbd8f3706a9bcac599e" category="list-text">Criação e gerenciamento de clones instantâneos e no local para clonagem de dados</block>
-  <block id="7cacd07dfdd5c4feadcbf23d19f9972d" category="list-text">Exibindo métricas adicionais diretamente do ONTAP, como a versão do ONTAP</block>
-  <block id="f22e542eda471e2702ed07136761fd6c" category="list-text">Exibindo detalhes da LIF da storage VM e do cluster, incluindo funções, endpoints, nós, endereços IP e status</block>
   <block id="526aa50fb911c91291e959f7543639b0" category="doc">Gerencie painéis personalizados no NetApp Workload Factory</block>
   <block id="dbc831d32bec483a9698bd8ffbae773b" category="doc">Gerencie recursos de IA no NetApp Workload Factory</block>
   <block id="a1212a4e5f083322acc45c56b9938112" category="summary">Você pode visualizar os links associados à sua conta, atualizar as senhas para autenticação de links e remover um link no NetApp Workload Factory.</block>
@@ -1934,7 +1897,6 @@
   <block id="ba309604a791da2fbf6b620fc085c387" category="paragraph">Ambas as opções estão desativadas por padrão para manter as respostas concisas. Ative-as quando precisar de mais transparência ou estiver solucionando problemas no comportamento dos agentes.</block>
   <block id="cd9b6d5e3d6f46f09890d134dcd76b6f" category="list-text">Na página *Configurações de agentes*, acesse a seção *Nível de detalhamento*.</block>
   <block id="5af9190832e86a39b32955d77e972b2e" category="list-text">Selecione as opções de detalhamento que você deseja ativar.</block>
-  <block id="17f306dd010c4f9182635b5f5e336fa1" category="paragraph">O Workload Factory inclui diversos recursos com tecnologia de IA que aprimoram sua experiência, como o Ask Me, agentes de IA, painéis personalizados, o Rule builder e analisadores para EMS, logs de banco de dados e latência.</block>
   <block id="cbdbc1bacc2d0ff55d93219e225f857a" category="list-text">Desativa todos os recursos de IA. Os usuários não poderão mais usar o Ask Me, o AI Agent, analisadores, painéis personalizados, o criador de regras ou outras ferramentas com tecnologia de IA.</block>
   <block id="c04236280596e42d063458cddb934506" category="list-text">Agentes de IA</block>
   <block id="3189c2a21a0d40fdf4391d22fec8b33c" category="inline-link-macro">Saiba mais sobre os agentes de IA</block>
@@ -1991,7 +1953,6 @@
   <block id="fdb1959aef23285e43fe2cdcd4f28fee" category="paragraph">Controle o acesso aos recursos de IA no Workload Factory. Você pode desativar os recursos de IA ou usar o AWS Bedrock gerenciado pela NetApp ou pela sua organização.</block>
   <block id="6f5403c75b81b8b52cd43cae97fcf772" category="list-text">Bedrock gerenciado pelo cliente</block>
   <block id="c18ad30e2ef4050c256483f9a51ad2de" category="list-text">Use sua própria configuração do AWS Bedrock.</block>
-  <block id="edf60b9bc6b08bdb2aa52c67c9ff0924" category="list-text">Para obter os melhores resultados, NetApp recomenda usar o Anthropic Claude Sonnet 4.5 ou 4.6 com sua configuração do Amazon Bedrock</block>
   <block id="4580e55cbed2076f7b001c4793810627" category="list-text">Se você usa o Bedrock gerenciado pelo cliente, atualize a política da AWS para as credenciais vinculadas à função IAM do Workload Factory.</block>
   <block id="42f8e0cc53973b95fb8c5ab1b1940d45" category="admonition">Adicione as permissões necessárias à política da AWS para as credenciais vinculadas à função IAM do Workload Factory.</block>
   <block id="d8180f5e900b1f6f9e24a34bcc5df784" category="list-text">No menu, selecione *Administração* &gt; *Configurações* &gt; *Ferramentas de IA*.</block>
@@ -2334,4 +2295,61 @@
   <block id="0a5a55ef86ce8d6a99addaac01429ff1" category="cell">Remover grupo de segurança na exclusão do sistema de arquivos</block>
   <block id="ce2e385c56a5fe4ee43ddce918ace3d0" category="cell">Grupos de segurança órfãos</block>
   <block id="129816675b3df3f0fe475cfb20d8f666" category="paragraph">Escopo do recurso: as ações de modificação do grupo de segurança (Autorizar, Revogar, Excluir) são restritas a recursos marcados<block ref="ca26362c93e15a413626a4bafd6cc62f" prefix=" " category="inline-code"></block>.</block>
+  <block id="32ea69e1c229fe634c8cd5413fd6dd41" category="paragraph">Um link do NetApp Workload Factory cria uma relação de confiança e conectividade entre uma conta do Workload Factory e um ou mais sistemas de arquivos FSx for ONTAP. Esse link permite monitorar e gerenciar determinados recursos do sistema de arquivos diretamente por meio de chamadas à API REST do ONTAP, que não estão disponíveis na API do Amazon FSx for ONTAP.</block>
+  <block id="4a4d678331ad42aa31e86f143928ea2a" category="paragraph">Os links permitem que o Workload Factory execute operações que não estão disponíveis nativamente por meio da API do Amazon FSx for ONTAP. Os links permitem recursos avançados e automações do ONTAP, o que aprimora o gerenciamento dos sistemas de arquivos FSx for ONTAP.</block>
+  <block id="892b610241e0c4cfc8b948322efa605b" category="paragraph">Os links oferecem estes benefícios:</block>
+  <block id="a54803826a44578c0f96da6069ba8cf8" category="list-text">Os links permitem que o NetApp Console envie comandos do ONTAP diretamente para o seu sistema de arquivos FSx for ONTAP, fornecendo recursos avançados do ONTAP além do que a AWS oferece nativamente.</block>
+  <block id="55b0a168e75024b6fbeba5b4ef1ee445" category="list-text">O Links utiliza o AWS Lambda para executar código em resposta a eventos. Essa abordagem sem servidor elimina a dependência de uma instância em execução na sua VPC.</block>
+  <block id="c9ea7d6d61584d4cb7bdc316ea95efb8" category="paragraph">Os links usam o AWS Lambda. O Lambda executa código em resposta a eventos e gerencia automaticamente os recursos de computação necessários para esse código. Os links que você cria fazem parte da sua conta da NetApp e estão associados a uma conta da AWS.</block>
+  <block id="0498a4deaac1bfa1a8eca083bb273cb5" category="paragraph">Após criar um link, você pode associá-lo a um ou mais sistemas de arquivos do FSx for ONTAP. Você pode selecionar vários sistemas de arquivos e associá-los a um link novo ou existente em uma única operação, mesmo que o link já tenha sistemas de arquivos associados. Cada sistema de arquivos pode ser associado a apenas um link na mesma conta do NetApp. Se você tiver várias contas do NetApp, um único sistema de arquivos poderá ser associado a links adicionais em contas diferentes do NetApp.</block>
+  <block id="03a7e3559bc6f60c8edc42fff65f32ae" category="paragraph">Você cria e associa links na página Links do menu Administração no Workload Factory.</block>
+  <block id="20f2906216b54d7f14a3f0373b175b96" category="paragraph">Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do Workload Factory ou no AWS Secrets Manager. O Workload Factory não oferece suporte à alteração de modos de autenticação.</block>
+  <block id="e85278ee868fc4ed23c0f3d273e30c13" category="paragraph">O Workload Factory oferece suporte à conectividade de links para contas do GovCloud. O Workload Factory utiliza chaves de autenticação do GovCloud, permitindo acesso seguro e sem agente às operações do FSx for ONTAP por meio de mecanismos aprovados pelo GovCloud.</block>
+  <block id="d87666562d5c54b0e6dd998e6ca8a4b4" category="paragraph">Cada transação que o Lambda executa gera uma cobrança. Como o Lambda atua como um intermediário entre o Workload Factory e o sistema de arquivos, você é cobrado quando o Lambda envia uma solicitação para a API REST do ONTAP em um sistema de arquivos e quando envia a resposta de volta para o Workload Factory.</block>
+  <block id="bdfe990b60cfde601a5dd9e5f563624a" category="list-text">Criação e gerenciamento de clones para clonagem instantânea de dados no local</block>
+  <block id="fe7955c813bcb285d155186f5202f3f2" category="list-text">Métricas adicionais diretamente do ONTAP, como a versão do ONTAP</block>
+  <block id="8a77fa4e384bb6aadd9db133c6c3d1b4" category="list-text">Detalhes da LIF da VM de armazenamento e do cluster, incluindo funções, endpoints, nós, endereços IP e status</block>
+  <block id="81a9f96e5c919c4cddd5e8baf33bc31f" category="doc">Edite o título e a descrição personalizados do painel</block>
+  <block id="e2c2437b93fb3b379ae799b9c5ec87b7" category="paragraph">Você pode editar o título e a descrição de um painel personalizado no catálogo de painéis ou na visualização do painel para mantê-los precisos conforme o painel mudar. Ambos os campos são obrigatórios, e dois painéis podem ter o mesmo título.</block>
+  <block id="d030448981400ac2939566a8b11f10ec" category="inline-link-macro">Aprenda a gerenciar painéis personalizados</block>
+  <block id="a0df1d3fd3bf97547f178fc3a2c15747" category="paragraph"><block ref="a0df1d3fd3bf97547f178fc3a2c15747" category="inline-link-macro-rx"></block></block>
+  <block id="e84199af3f0a22cf508c7275319c9d81" category="section-title">Associe vários sistemas de arquivos do FSx for ONTAP a um link</block>
+  <block id="9618a351b6032a7e1eee8e331d0dc5d5" category="paragraph">Agora você pode associar vários sistemas de arquivos do FSx for ONTAP a um link novo ou existente em um único fluxo de trabalho, em vez de repetir a associação para cada sistema de arquivos. Você pode autenticar o link inserindo as credenciais do ONTAP para cada sistema de arquivos ou aplicando as mesmas credenciais a vários sistemas de arquivos.</block>
+  <block id="cdad6ce692e2082641da7e7892d7c476" category="inline-link-macro">Aprenda como associar um link aos sistemas de arquivos FSx for ONTAP</block>
+  <block id="f2cb80592d2645e80d96ee47d68c03e3" category="paragraph"><block ref="f2cb80592d2645e80d96ee47d68c03e3" category="inline-link-macro-rx"></block></block>
+  <block id="63cf639eb86d6ae71550aeb0af119206" category="summary">Crie um link Lambda, associe-o aos sistemas de arquivos do FSx for ONTAP e autentique o link para conectar uma conta do Workload Factory ao gerenciamento avançado do ONTAP.</block>
+  <block id="d1c370c383fb9e0cdae200720c1e4ef6" category="doc">Conecte o Workload Factory ao FSx for ONTAP com um link do Lambda</block>
+  <block id="6ad3a9ce1b2d31d12a42b538f06dfc15" category="paragraph">Os links exigem autenticação. Você pode autenticar links usando credenciais armazenadas no serviço de credenciais do Workload Factory ou no AWS Secrets Manager. Há suporte para apenas um método de autenticação por link. Por exemplo, se você selecionar a autenticação de link com o AWS Secrets Manager, não poderá alterar o método de autenticação posteriormente.</block>
+  <block id="6464dd718aff688caf47a43c871dc070" category="paragraph">Neste fluxo de trabalho, você pode criar um link automaticamente ou manualmente. Se você tiver uma conta do AWS GovCloud, deverá criar um novo link manualmente.</block>
+  <block id="80b8fa034ed3270b5896c28e41c000ec" category="list-text">Automaticamente: cria um link com registro automático via o Workload Factory. Um link criado automaticamente requer tokens para a automação do Workload Factory. O código do CloudFormation tem curta duração e é válido por até seis horas.</block>
+  <block id="e91d8452e022e9475ade428f71cafa7d" category="list-text">Manualmente: cria um link com registro manual usando CloudFormation ou o Terraform do Codebox. O código persiste, dando a você mais tempo para concluir a operação. Essa opção é útil ao trabalhar com equipes como Segurança e DevOps que podem primeiro precisar conceder as permissões necessárias para concluir a criação do link.</block>
+  <block id="bac155d54577af5958e3aae28c7a8aa6" category="list-text">Decida qual opção de criação de links usar.</block>
+  <block id="b69d4d7c7d904e15073eecc8fc55c671" category="list-text">Você precisa de pelo menos um sistema de arquivos do FSx for ONTAP no Workload Factory. Para descobrir sistemas de arquivos do FSx for ONTAP, você precisa ter uma conta da AWS com permissões para instâncias do FSx for ONTAP e <block ref="a253a365fdf90416889360c06d5b56a2" category="inline-link-macro-rx"></block> com permissões de _view, planning, and analysis_ para gerenciamento de armazenamento.</block>
+  <block id="9b65620a4612f716c396d78c03eeadb9" category="list-text">Selecione *Criar pilha* e depois selecione *Continuar*.</block>
+  <block id="bdf4fb4f25e2953da6341f057d36cec0" category="list-text">Retorne à interface do Workload Factory. O link está associado ao sistema de arquivos FSx for ONTAP.</block>
+  <block id="226e9fdf0775b0c461d68a6b007707c2" category="paragraph">Você pode criar um link usando duas ferramentas de infraestrutura como código (IaC) do Codebox: CloudFormation ou Terraform. Você extrai o ARN do link do AWS CloudFormation e o insere no console do Workload Factory. O Workload Factory registra manualmente o link para você.</block>
+  <block id="6095de82ee2460a908bdcc5bfde1912d" category="list-text">*Cadastro de link*: selecione CloudFormation ou Terraform e siga as instruções para cadastrar o link.</block>
+  <block id="537f362959c97eeae0de132f84d6f3a4" category="list-text">Na página Links, selecione *Criar e associar link*.</block>
+  <block id="99a735671b1f5f11fb7356c491c9fe5e" category="list-text">Na caixa de diálogo "Associar link", forneça as seguintes informações para a etapa 1 de 3:</block>
+  <block id="ac70f77dfadaae1c53eca707ee39fa43" category="list-text">*Conta AWS*: selecione a conta AWS à qual deseja associar o link.</block>
+  <block id="cc4fd060592c7f8b84b1124d9f144e9f" category="list-text">*Região*: selecione a região para o link.</block>
+  <block id="03871fca9384aa4d57fbc18cd7f18ed6" category="list-text">*VPC*: selecione a VPC à qual associar o link.</block>
+  <block id="288f41578f50877b0ecfba67b525ff8c" category="list-text">*Sistemas de arquivos FSx for ONTAP*: selecione um ou mais sistemas de arquivos para associar ao link.</block>
+  <block id="7c37a5c292d2c11f3916e24a93e93035" category="list-text">Selecione *Continuar* para a etapa 2 de 3.</block>
+  <block id="20b7a7edd1403029949573b59cfe19bd" category="list-text">Forneça as seguintes informações para a etapa 2 de 3:</block>
+  <block id="72885bfdaf0bf889a722c14a535c36b9" category="list-text">Selecione *Associar um link existente*.</block>
+  <block id="6c4a383e4cafa6058c71c42988771439" category="list-text">*Nome do link*: selecione o link.</block>
+  <block id="dcd2960e88e14e0e1ccee6775e209177" category="list-text">Selecione *Continuar* para a etapa 3 de 3.</block>
+  <block id="d1378c48d939210602be869a2ccd9177" category="list-text">Selecione o modo de autenticação. Insira os detalhes do modo de autenticação para cada sistema de arquivos.</block>
+  <block id="d91da6e1a5a3d154af719fb3020a3b21" category="list-text">*A Workload Factory*: digite a senha duas vezes.</block>
+  <block id="f0d1286b5131549500afbbd8e1e44773" category="list-text">*AWS Secrets Manager*: insira o ARN do segredo.</block>
+  <block id="1054e7cee5045661c2dae3afe8f146e4" category="list-text">Selecione *Authenticate*.</block>
+  <block id="c28ad881b4f0dbf4d9e80b7c77a541a6" category="paragraph">O link está associado ao(s) sistema(s) de arquivos do FSx for ONTAP. Você pode executar operações avançadas do ONTAP.</block>
+  <block id="6ef7b946ec697d64cc3d52c185a8c851" category="paragraph">*Solução*: no AWS Secrets Manager, forneça credenciais que possam autenticar os sistemas de arquivos FSx for ONTAP.</block>
+  <block id="4a9f7350b8d8500b00182c8cc25bdd54" category="paragraph">O Workload Factory inclui diversos recursos com tecnologia de IA que aprimoram sua experiência, como "Ask Me", agentes de IA, painéis personalizados, regras personalizadas e analisadores para EMS, logs de banco de dados e latência.</block>
+  <block id="6347580b91437dcd5e409f814f3c41b2" category="list-text">Para obter os melhores resultados, NetApp recomenda usar o modelo Anthropic Claude Sonnet mais recente com sua configuração do Amazon Bedrock.</block>
+  <block id="775e9862761f60679819314144292794" category="summary">Confira os novos recursos e melhorias para a administração do NetApp Workload Factory, incluindo credenciais do provedor de nuvem e atualizações do Codebox.</block>
+  <block id="da7b2da140d9757be76296d994af442d" category="doc">Novidades na administração do NetApp Workload Factory</block>
+  <block id="f29eac2b12d8a9a2befbbe2675f2fa0f" category="paragraph">Conheça os novos recursos e aprimoramentos de administração do NetApp Workload Factory, como credenciais de provedores de nuvem e o Codebox, para que você possa aproveitar os novos recursos ao configurar e gerenciar o Workload Factory.</block>
+  <block id="5fd02484bbe1124b48ec6e3c36e522cb" category="section-title">26 de novembro de 2026</block>
 </blocks>
