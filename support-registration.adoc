@@ -7,7 +7,7 @@ summary: Antes de abrir um caso de suporte com o suporte técnico da NetApp , vo
 = Registre sua conta do Workload Factory para NetApp suporte
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -53,7 +53,7 @@ Selecionar esta opção abre o NetApp Console em uma nova guia do navegador e ca
 A página *recursos* deve mostrar que sua conta está registrada para suporte.
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["Uma captura de tela que mostra um número de série de conta e uma caixa de seleção verde e o texto registrado para suporte."]
+image:screenshot-support-registration.png["Uma captura de tela que mostra um número de série de conta e uma caixa de seleção verde e o texto registrado para suporte."]
 
 +
 Observe que outros usuários do NetApp Console não verão o mesmo status de registro de suporte se não tiverem associado uma conta do NetApp Support Site ao login do NetApp Console. No entanto, isso não significa que sua conta NetApp não esteja registrada para suporte. Desde que um usuário na conta tenha seguido essas etapas, sua conta foi registrada.
@@ -91,7 +91,7 @@ Selecionar esta opção abre o NetApp Console em uma nova guia do navegador e ca
 
 . Localize o número de série da ID da conta na página recursos de suporte.
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["Uma captura de tela do menu Ajuda onde suporte é a primeira opção listada"]
+image:screenshot-serial-number.png["Uma captura de tela do menu Ajuda onde suporte é a primeira opção listada"]
 
 . Navegue https://register.netapp.com["Site de Registro de suporte da NetApp"^] e selecione *não sou um Cliente NetApp registado*.
 . Preencha os campos obrigatórios (aqueles com asteriscos vermelhos).
